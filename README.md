@@ -13,15 +13,18 @@ Welcome to my second C++ project! This is a classic, console-based **Number Gues
 * **Data Types:** Optimised memory usage by using `short` instead of standard `int` for small numbers.
 
 ## ⚙️ How to Run
+
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/fdghdfydfojtrjerwj/Cpp-number-guessing-game.git](https://github.com/fdghdfydfojtrjerwj/Cpp-number-guessing-game.git)
-   
-   1.	Compile the code using any C++ compiler (e.g., g++):
-   g++ -o guessing_game main.cpp
+```bash
+git clone https://github.com/fdghdfydfojtrjerwj/Cpp-number-guessing-game.git
+```
+2.	Compile the code using any C++ compiler (e.g., g++):
+```bash
+g++ -o guessing_game main.cpp
+```
+1.	Run the executable:
+```bash
+./guessing_game
+```
 
-   2.	Run the executable:
-   ./guessing_game
 
-   
-    
