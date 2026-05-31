@@ -22,7 +22,7 @@ git clone https://github.com/fdghdfydfojtrjerwj/Cpp-number-guessing-game.git
 ```bash
 g++ -o guessing_game main.cpp
 ```
-1.	Run the executable:
+3.	Run the executable:
 ```bash
 ./guessing_game
 ```
