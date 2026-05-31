@@ -15,4 +15,13 @@ Welcome to my second C++ project! This is a classic, console-based **Number Gues
 ## ⚙️ How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/fdghdfydfojtrjerwj/C-number-guessing-game.git](https://github.com/fdghdfydfojtrjerwj/C-number-guessing-game.git)  
+   git clone [https://github.com/fdghdfydfojtrjerwj/Cpp-number-guessing-game.git](https://github.com/fdghdfydfojtrjerwj/Cpp-number-guessing-game.git)
+   
+   1.	Compile the code using any C++ compiler (e.g., g++):
+   g++ -o guessing_game main.cpp
+
+   2.	Run the executable:
+   ./guessing_game
+
+   
+    
